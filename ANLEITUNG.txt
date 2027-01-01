@@ -1,0 +1,15 @@
+INSTALLER BAUEN (ohne Python auf deinem PC)
+1. Auf github.com kostenlos anmelden, neues OEFFENTLICHES Repository anlegen.
+2. ZIP entpacken und den INHALT (auch den Ordner .github) ueber "uploading an existing file" hochladen.
+3. Reiter "Actions" abwarten, bis der Lauf gruen ist.
+4. Unter "Releases" die Datei NexusOptimizer-Setup.exe herunterladen.
+
+SMART APP CONTROL
+Der so gebaute Installer ist UNSIGNIERT und wird sehr wahrscheinlich blockiert.
+- Microsofts Artifact Signing gibt es fuer Privatpersonen nur in USA/Kanada.
+- Moeglich: Code-Signing-Zertifikat fuer Einzelpersonen bei einer Zertifizierungsstelle (z. B. Certum).
+  Danach mit signieren.cmd alle Dateien, Installer und Deinstaller signieren.
+- Alternative: Veroeffentlichung im Microsoft Store (Pruefung und Anpassungen noetig).
+Selbst erstellte Zertifikate reichen nicht.
+
+CPU-Temperatur (optional): LibreHardwareMonitor, Options > Remote Web Server > Run.
